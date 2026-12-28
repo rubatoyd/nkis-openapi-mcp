@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<result>
+		<OTP_ID>OTP_0000000000018897</OTP_ID>
+		<OTP_SEQ>0</OTP_SEQ>
+		<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+		<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+		<OTC_CD_NM>정책·연구자료</OTC_CD_NM>
+		<RND_TYPE_CLA_CD_NM>기타</RND_TYPE_CLA_CD_NM>
+		<OTP_HAN_NM>인공지능(AI)을 활용한 배추가격 예측 고도화 방안 연구</OTP_HAN_NM>
+		<INCHARGE_NM>박민철</INCHARGE_NM>
+		<PUBAGC>한국농촌경제연구원</PUBAGC>
+		<PBL_YY>2026</PBL_YY>
+		<ISBN>979-11-6149-904-8</ISBN>
+		<HAN_ABS>농산물 가격 예측 정보는 농가, 유통·가공 기업, 정부의 의사결정에 활용되는 기초 자료이며, 최근 시계열 예측 분야에서는 대규모 데이터에 사전 학습된 파운데이션 모형(foundation model)이 우수한 성능을 보이고 있음. 본 연구는 보다 발전된 인공지능 모형을 농업관측 업무에 효과적으로 도입하는 방안을 제시하여 농산물 가격 예측을 정확도·신뢰도·중장기 예측 안정성 측면에서 고도화하고자 함.</HAN_ABS>
+		<ORG_LINK>https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018897&amp;otpSeq=0</ORG_LINK>
+		<ORG_LINK_POPUP>https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018897&amp;otpSeq=0&amp;popup=P</ORG_LINK_POPUP>
+	</result>
+</root>

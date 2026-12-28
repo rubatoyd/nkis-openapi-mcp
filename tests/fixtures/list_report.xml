@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<TOTAL_COUNT>40845</TOTAL_COUNT>
+	<results>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018899</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<LCLA_SCS_ID>D</LCLA_SCS_ID>
+			<LCLA_SCS_NM>노동</LCLA_SCS_NM>
+			<MCLA_SCS_ID>D2</MCLA_SCS_ID>
+			<MCLA_SCS_NM>고용</MCLA_SCS_NM>
+			<OTP_HAN_NM>고용평등임금공시제 입법 방안 연구</OTP_HAN_NM>
+			<INCHARGE_NM>구미영</INCHARGE_NM>
+			<PUBAGC>한국여성정책연구원</PUBAGC>
+			<PBL_YY>2026  </PBL_YY>
+            <PBL_DATE>20260926</PBL_DATE>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018899&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018889</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<LCLA_SCS_ID>O</LCLA_SCS_ID>
+			<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+			<MCLA_SCS_ID>O1</MCLA_SCS_ID>
+			<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+			<OTP_HAN_NM>공공비축제 운용 실태와 재설계 방향</OTP_HAN_NM>
+			<INCHARGE_NM>김태훈</INCHARGE_NM>
+			<PUBAGC>한국농촌경제연구원</PUBAGC>
+			<PBL_YY>2026  </PBL_YY>
+            <PBL_DATE>20260930</PBL_DATE>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018889&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018879</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<LCLA_SCS_ID>I</LCLA_SCS_ID>
+			<LCLA_SCS_NM>사회문제</LCLA_SCS_NM>
+			<MCLA_SCS_ID>I2</MCLA_SCS_ID>
+			<MCLA_SCS_NM>소아·청소년</MCLA_SCS_NM>
+			<OTP_HAN_NM>고립·은둔 청소년 지원 사업 성과 지표 개발 연구 : 성평등가족부 고립·은둔 청소년 원스톱 패키지 사례를 중심으로</OTP_HAN_NM>
+			<INCHARGE_NM>유민상</INCHARGE_NM>
+			<PUBAGC>한국청소년정책연구원</PUBAGC>
+			<PBL_YY>2026  </PBL_YY>
+            <PBL_DATE>20260925</PBL_DATE>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018879&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+	</results>
+</root>
+

@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<TOTAL_COUNT>112848</TOTAL_COUNT>
+	<RESULT_R>
+	<TOTAL_COUNT_R>40845</TOTAL_COUNT_R>
+	<results>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018899</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>R</OTP_CD>
+			<OTP_CD_NM>연구보고서</OTP_CD_NM>
+			<OTP_HAN_NM>고용평등임금공시제 입법 방안 연구</OTP_HAN_NM>
+			<LCLA_SCS_NM>노동</LCLA_SCS_NM>
+			<MCLA_SCS_NM>고용</MCLA_SCS_NM>
+			<PUBAGC>한국여성정책연구원</PUBAGC>
+			<PBL_YY>2026  </PBL_YY>
+            <PBL_DATE>20260926</PBL_DATE>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018899&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018889</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>R</OTP_CD>
+			<OTP_CD_NM>연구보고서</OTP_CD_NM>
+			<OTP_HAN_NM>공공비축제 운용 실태와 재설계 방향</OTP_HAN_NM>
+			<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+			<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+			<PUBAGC>한국농촌경제연구원</PUBAGC>
+			<PBL_YY>2026  </PBL_YY>
+            <PBL_DATE>20260930</PBL_DATE>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018889&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018879</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>R</OTP_CD>
+			<OTP_CD_NM>연구보고서</OTP_CD_NM>
+			<OTP_HAN_NM>고립·은둔 청소년 지원 사업 성과 지표 개발 연구 : 성평등가족부 고립·은둔 청소년 원스톱 패키지 사례를 중심으로</OTP_HAN_NM>
+			<LCLA_SCS_NM>사회문제</LCLA_SCS_NM>
+			<MCLA_SCS_NM>소아·청소년</MCLA_SCS_NM>
+			<PUBAGC>한국청소년정책연구원</PUBAGC>
+			<PBL_YY>2026  </PBL_YY>
+            <PBL_DATE>20260925</PBL_DATE>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018879&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+	</results>
+	</RESULT_R>
+	<RESULT_M>
+	<TOTAL_COUNT_M>11472</TOTAL_COUNT_M>
+	<results>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018898</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>M</OTP_CD>
+			<OTP_CD_NM>정책/연구자료</OTP_CD_NM>
+			<OTP_HAN_NM>2026년 농업·농촌 국민의식 조사</OTP_HAN_NM>
+			<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+			<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+			<PUBAGC>한국농촌경제연구원</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018898&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018897</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>M</OTP_CD>
+			<OTP_CD_NM>정책/연구자료</OTP_CD_NM>
+			<OTP_HAN_NM>인공지능(AI)을 활용한 배추가격 예측 고도화 방안 연구</OTP_HAN_NM>
+			<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+			<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+			<PUBAGC>한국농촌경제연구원</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018897&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018896</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>M</OTP_CD>
+			<OTP_CD_NM>정책/연구자료</OTP_CD_NM>
+			<OTP_HAN_NM>AI 시대 영유아 독서교육 방향과 과제</OTP_HAN_NM>
+			<LCLA_SCS_NM>교육</LCLA_SCS_NM>
+			<MCLA_SCS_NM>유아교육</MCLA_SCS_NM>
+			<PUBAGC>육아정책연구소</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018896&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+	</results>
+	</RESULT_M>
+	<RESULT_J>
+	<TOTAL_COUNT_J>54754</TOTAL_COUNT_J>
+	<results>
+	
+		<result>
+			<OTP_ID>IPVOL000000000012874</OTP_ID>
+			<OTP_SEQ>-1</OTP_SEQ>
+			<OTP_CD>J</OTP_CD>
+			<OTP_CD_NM>정기간행물</OTP_CD_NM>
+			<OTP_HAN_NM>2026년 3분기</OTP_HAN_NM>
+			<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+			<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+			<PUBAGC>한국해양수산개발원</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view3.do?volId=IPVOL000000000012874&amp;articleSeq=-1</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>IPVOL000000000012873</OTP_ID>
+			<OTP_SEQ>-1</OTP_SEQ>
+			<OTP_CD>J</OTP_CD>
+			<OTP_CD_NM>정기간행물</OTP_CD_NM>
+			<OTP_HAN_NM>제742호</OTP_HAN_NM>
+			<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+			<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+			<PUBAGC>한국해양수산개발원</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view3.do?volId=IPVOL000000000012873&amp;articleSeq=-1</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>IPVOL000000000012872</OTP_ID>
+			<OTP_SEQ>1</OTP_SEQ>
+			<OTP_CD>J</OTP_CD>
+			<OTP_CD_NM>정기간행물</OTP_CD_NM>
+			<OTP_HAN_NM>No.319 인공지능 전환(AX) 시대의 도시재생 정책과제와 추진방향</OTP_HAN_NM>
+			<LCLA_SCS_NM>국토개발</LCLA_SCS_NM>
+			<MCLA_SCS_NM>도시·지역계획</MCLA_SCS_NM>
+			<PUBAGC>건축공간연구원</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view3.do?volId=IPVOL000000000012872&amp;articleSeq=1</ORG_LINK>
+		</result>
+	
+	</results>
+	</RESULT_J>
+	<RESULT_S>
+	<TOTAL_COUNT_S>3563</TOTAL_COUNT_S>
+	<results>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018895</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>S</OTP_CD>
+			<OTP_CD_NM>세미나자료</OTP_CD_NM>
+			<OTP_HAN_NM>모두의 농어촌, 기본 사회로 여는 농어촌의 미래: 2026 농어업인 삶의 질 향상 정책 컨퍼런스</OTP_HAN_NM>
+			<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+			<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+			<PUBAGC>한국농촌경제연구원</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view2.do?otpId=OTP_0000000000018895&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018894</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>S</OTP_CD>
+			<OTP_CD_NM>세미나자료</OTP_CD_NM>
+			<OTP_HAN_NM>2026년 식품소비행태조사 결과발표대회</OTP_HAN_NM>
+			<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+			<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+			<PUBAGC>한국농촌경제연구원</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view2.do?otpId=OTP_0000000000018894&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>OTP_0000000000018893</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>S</OTP_CD>
+			<OTP_CD_NM>세미나자료</OTP_CD_NM>
+			<OTP_HAN_NM>2045 전략 전문가 세미나: 농업·농촌의 미래를 그리다</OTP_HAN_NM>
+			<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+			<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+			<PUBAGC>한국농촌경제연구원</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view2.do?otpId=OTP_0000000000018893&amp;otpSeq=0</ORG_LINK>
+		</result>
+	
+	</results>
+	</RESULT_S>
+	<RESULT_V>
+	<TOTAL_COUNT_V>2214</TOTAL_COUNT_V>
+	<results>
+	
+		<result>
+			<OTP_ID>V0000033702</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>V</OTP_CD>
+			<OTP_CD_NM>영상자료</OTP_CD_NM>
+			<OTP_HAN_NM>저궤도(LEO) 위성통신과 개발도상국 디지털 포용</OTP_HAN_NM>
+			<LCLA_SCS_NM>방송·통신·정보</LCLA_SCS_NM>
+			<MCLA_SCS_NM>방송·통신·정보일반</MCLA_SCS_NM>
+			<PUBAGC>정보통신정책연구원</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/video_view.do?vdo_id=V0000033702&amp;otpSeq=</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>V0000033662</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>V</OTP_CD>
+			<OTP_CD_NM>영상자료</OTP_CD_NM>
+			<OTP_HAN_NM>취약청년의 건강을 알아보자 | 보건사회연구온(ON)</OTP_HAN_NM>
+			<LCLA_SCS_NM>보건·사회복지</LCLA_SCS_NM>
+			<MCLA_SCS_NM>보건·사회복지일반</MCLA_SCS_NM>
+			<PUBAGC>한국보건사회연구원</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/video_view.do?vdo_id=V0000033662&amp;otpSeq=</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>V0000033642</OTP_ID>
+			<OTP_SEQ>0</OTP_SEQ>
+			<OTP_CD>V</OTP_CD>
+			<OTP_CD_NM>영상자료</OTP_CD_NM>
+			<OTP_HAN_NM>기초연금, 지급 대상과 급여 수준은 어떻게 달라져야 할까?｜줌인리서치 EP.12</OTP_HAN_NM>
+			<LCLA_SCS_NM>경제</LCLA_SCS_NM>
+			<MCLA_SCS_NM>경제일반</MCLA_SCS_NM>
+			<PUBAGC>한국조세재정연구원</PUBAGC>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/video_view.do?vdo_id=V0000033642&amp;otpSeq=</ORG_LINK>
+		</result>
+	
+	</results>
+	</RESULT_V>
+</root>

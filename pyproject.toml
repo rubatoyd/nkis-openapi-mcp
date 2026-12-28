@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nkis-openapi-mcp"
+version = "0.1.0"
+description = "MCP server + CLI for NKIS (국가정책연구포털), the Korean national policy research portal OpenAPI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Yeondong Yang" }]
+keywords = ["mcp", "nkis", "korea", "policy-research", "research-report", "openapi", "metadata"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+]
+dependencies = [
+    "mcp>=1.2.0,<2",  # 🔴 상한 필수 — mcp 2.0 에서 `mcp.server.fastmcp` 가 제거됐다(자매 저장소들이 겪은 일).
+    "requests>=2.31.0",
+    "truststore>=0.9",  # 교육망/사내망 SSL 검사 장비 대응(OS 신뢰저장소 사용, 검증은 유지)
+]
+
+[project.scripts]
+nkis-openapi-mcp = "nkis_mcp.server:main"   # 패키지명과 동일
+nkis-mcp = "nkis_mcp.server:main"           # 짧은 별칭 (MCP 등록에 사용)
+nkis = "nkis_mcp.cli:main"                  # CLI
+
+[project.urls]
+Homepage = "https://github.com/rubatoyd/nkis-openapi-mcp"
+Repository = "https://github.com/rubatoyd/nkis-openapi-mcp"
+Issues = "https://github.com/rubatoyd/nkis-openapi-mcp/issues"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nkis_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# 캐시도 동기화 폴더 밖 원칙 — pytest 캐시를 만들지 않는다
+addopts = "-p no:cacheprovider"

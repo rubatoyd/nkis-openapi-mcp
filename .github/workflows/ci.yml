@@ -1,0 +1,25 @@
+name: CI
+
+# main 이 곧 배포다 — 등록이 `uvx --from git+…`(HEAD)라 푸시하면 다음 기동에 바로 반영된다.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["README.md", "docs/**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.0.1
+      - run: uv sync
+      - name: 오프라인 시험
+        run: uv run pytest -q
+      - name: 서버 기동과 도구 목록 (인증키 없이)
+        run: uv run python scripts/mcp_smoke.py
+      - name: 새로 해석한 의존성으로도 뜨는지 (uvx 는 uv.lock 을 보지 않는다)
+        run: uv run --isolated --no-project --with . python scripts/mcp_smoke.py

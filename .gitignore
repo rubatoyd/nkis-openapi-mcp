@@ -1,0 +1,18 @@
+# 자격증명·로컬 설정
+.env
+.env.*
+.claude/settings.local.json
+
+# 산출물·캐시
+probe-out/
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# PC 마다 다른 에이전트 설정
+.codex/
+AGENTS.md

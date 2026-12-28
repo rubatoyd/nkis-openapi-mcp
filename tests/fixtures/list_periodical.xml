@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+	<TOTAL_COUNT>54754</TOTAL_COUNT>
+	<results>
+	
+		<result>
+			<OTP_ID>IPVOL000000000012874</OTP_ID>
+			<OTP_SEQ>-1</OTP_SEQ>
+			<LCLA_SCS_ID>O</LCLA_SCS_ID>
+			<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+			<MCLA_SCS_ID>O1</MCLA_SCS_ID>
+			<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+			<OTP_LIST_NM>2026년 3분기</OTP_LIST_NM>
+			<PUBAGC>한국해양수산개발원</PUBAGC>
+			<PUBAGC_TERM_NM>월간</PUBAGC_TERM_NM>
+			<ISBN></ISBN>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view3.do?volId=IPVOL000000000012874&amp;articleSeq=-1</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>IPVOL000000000012873</OTP_ID>
+			<OTP_SEQ>-1</OTP_SEQ>
+			<LCLA_SCS_ID>O</LCLA_SCS_ID>
+			<LCLA_SCS_NM>농림·해양·수산</LCLA_SCS_NM>
+			<MCLA_SCS_ID>O1</MCLA_SCS_ID>
+			<MCLA_SCS_NM>농림·해양·수산일반</MCLA_SCS_NM>
+			<OTP_LIST_NM>제742호</OTP_LIST_NM>
+			<PUBAGC>한국해양수산개발원</PUBAGC>
+			<PUBAGC_TERM_NM>주간</PUBAGC_TERM_NM>
+			<ISBN></ISBN>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view3.do?volId=IPVOL000000000012873&amp;articleSeq=-1</ORG_LINK>
+		</result>
+	
+		<result>
+			<OTP_ID>IPVOL000000000012872</OTP_ID>
+			<OTP_SEQ>1</OTP_SEQ>
+			<LCLA_SCS_ID>F</LCLA_SCS_ID>
+			<LCLA_SCS_NM>국토개발</LCLA_SCS_NM>
+			<MCLA_SCS_ID>F3</MCLA_SCS_ID>
+			<MCLA_SCS_NM>도시·지역계획</MCLA_SCS_NM>
+			<OTP_LIST_NM>No.319 인공지능 전환(AX) 시대의 도시재생 정책과제와 추진방향</OTP_LIST_NM>
+			<PUBAGC>건축공간연구원</PUBAGC>
+			<PUBAGC_TERM_NM>격주간</PUBAGC_TERM_NM>
+			<ISBN></ISBN>
+			<PBL_YY>2026</PBL_YY>
+			<ORG_LINK>https://www.nkis.re.kr/subject_view3.do?volId=IPVOL000000000012872&amp;articleSeq=1</ORG_LINK>
+		</result>
+	
+	</results>
+</root>
+
